@@ -27,7 +27,7 @@
 .dz-steps img { width: 100%; height: auto; border-radius: 20px; }
 .dz-cap { margin-top: 16px; }
 .dz-cap h3 { margin-bottom: .4rem; }
-.dz.live { height: 500vh; padding: 0; }
+.dz.live { height: 260vh; padding: 0; }
 .dz.live .dz-pin { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; align-items: center; overflow: hidden; }
 .dz.live .dz-grid { position: relative; height: 100%; }
 .dz.live .dz-steps { margin: 0; display: block; }

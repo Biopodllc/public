@@ -632,3 +632,7 @@ body.has-buybar { padding-bottom: 76px; }
 .phone, .phone.small { max-width: 44vw; }
 .app-split > * { min-width: 0; }
 body.menu-open .buy-bar { display: none; }
+
+/* Footer name: the brand spelling, in the site's own headline type */
+.site-footer .brand-wordmark { font-family: var(--font-display); font-weight: 500; font-size: 1.7rem; letter-spacing: -.01em; text-transform: none; }
+.site-footer .tagline { font-size: .9rem; letter-spacing: 0; text-transform: none; }
